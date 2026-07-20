@@ -1,8 +1,8 @@
-```markdown
 # Simple Agent From Scratch Without Framework
 
 An implementation of a **ReAct (Reasoning + Acting) AI Agent** in Python. This project demonstrates how AI agents perform step-by-step reasoning, dynamic tool selection, observation processing, and semantic RAG retrieval without relying on heavy frameworks like LangChain or LlamaIndex.
 
+```markdown
 ---
 
 ## ✨ Features
